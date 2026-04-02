@@ -1,18 +1,20 @@
 <svg width="1400" height="840" viewBox="0 0 1400 840" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1400" height="840" fill="#F6F7FB"/>
-  <rect x="120" y="90" width="1160" height="660" rx="24" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <text x="180" y="220" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700">Simple task management</text>
-  <text x="180" y="280" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700">for everyday work.</text>
-  <text x="180" y="340" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="24">Log in to access the dashboard. Session state is stored locally.</text>
-  <rect x="820" y="180" width="310" height="370" rx="20" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <text x="860" y="235" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Log in</text>
-  <text x="860" y="270" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="16">Use any credentials for this mock flow.</text>
-  <text x="860" y="330" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Email</text>
-  <rect x="860" y="345" width="230" height="48" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <text x="878" y="375" fill="#111827" font-family="Consolas, monospace" font-size="16">demo@antigravity.app</text>
-  <text x="860" y="430" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Password</text>
-  <rect x="860" y="445" width="230" height="48" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <text x="878" y="475" fill="#111827" font-family="Consolas, monospace" font-size="16">password123</text>
-  <rect x="860" y="515" width="230" height="50" rx="12" fill="#111827"/>
-  <text x="911" y="547" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Continue</text>
+  <rect width="1400" height="840" fill="#181F29"/>
+  <circle cx="180" cy="120" r="220" fill="#234A74" fill-opacity="0.18"/>
+  <circle cx="1210" cy="110" r="170" fill="#CE9652" fill-opacity="0.15"/>
+  <rect x="120" y="90" width="1160" height="660" rx="24" fill="#1C242F" stroke="rgba(159,180,205,0.14)"/>
+  <text x="180" y="220" fill="#EDF1F6" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700">Simple task management</text>
+  <text x="180" y="280" fill="#EDF1F6" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700">for everyday work.</text>
+  <text x="180" y="340" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="24">Log in to access the dashboard. Session state is stored locally.</text>
+  <rect x="820" y="180" width="320" height="380" rx="22" fill="#202935" stroke="rgba(159,180,205,0.14)"/>
+  <text x="860" y="238" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Log in</text>
+  <text x="860" y="273" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="16">Use any credentials for this mock flow.</text>
+  <text x="860" y="336" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Email</text>
+  <rect x="860" y="352" width="240" height="50" rx="14" fill="#1A212C" stroke="rgba(159,180,205,0.16)"/>
+  <text x="878" y="384" fill="#EDF1F6" font-family="Consolas, monospace" font-size="16">demo@antigravity.app</text>
+  <text x="860" y="438" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Password</text>
+  <rect x="860" y="454" width="240" height="50" rx="14" fill="#1A212C" stroke="rgba(159,180,205,0.16)"/>
+  <text x="878" y="486" fill="#EDF1F6" font-family="Consolas, monospace" font-size="16">password123</text>
+  <rect x="860" y="528" width="240" height="52" rx="14" fill="#234A74" stroke="rgba(240,199,142,0.32)"/>
+  <text x="926" y="561" fill="#FDFAF5" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Continue</text>
 </svg>

@@ -106,5 +106,5 @@ src
 
 ## Notes
 
-- This workspace is not connected to a GitHub remote yet, so a public repository still needs to be created and pushed.
+- The preview images above show the dark mode presentation of the app.
 - No backend or database is required for this demo.

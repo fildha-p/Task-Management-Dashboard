@@ -1,48 +1,60 @@
 <svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1400" height="900" fill="#F6F7FB"/>
-  <rect x="100" y="60" width="1200" height="110" rx="22" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <text x="150" y="112" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700">Task Dashboard</text>
-  <text x="150" y="145" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="18">Manage tasks, update status, and keep deadlines visible in one simple workspace.</text>
-  <rect x="1052" y="92" width="54" height="40" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <rect x="1120" y="92" width="92" height="40" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <rect x="1226" y="92" width="74" height="40" rx="12" fill="#111827"/>
-  <text x="1145" y="118" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Logout</text>
-  <text x="1247" y="118" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">New Task</text>
-  <rect x="100" y="200" width="1200" height="560" rx="22" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <text x="140" y="250" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Tasks</text>
-  <text x="140" y="282" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="16">Search, filter, sort, and manage your tasks.</text>
-  <rect x="140" y="320" width="390" height="46" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <rect x="546" y="320" width="220" height="46" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <rect x="782" y="320" width="250" height="46" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <text x="162" y="349" fill="#9CA3AF" font-family="Segoe UI, Arial, sans-serif" font-size="16">Search by title</text>
-  <text x="570" y="349" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="16">All statuses</text>
-  <text x="806" y="349" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="16">Due date: soonest first</text>
-  <line x1="140" y1="400" x2="1260" y2="400" stroke="#E5E7EB"/>
-  <text x="140" y="430" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">TITLE</text>
-  <text x="340" y="430" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">DESCRIPTION</text>
-  <text x="760" y="430" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">STATUS</text>
-  <text x="930" y="430" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">DUE DATE</text>
-  <text x="1100" y="430" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">ACTIONS</text>
-  <line x1="140" y1="450" x2="1260" y2="450" stroke="#E5E7EB"/>
-  <text x="140" y="492" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">Prepare sprint roadmap</text>
-  <text x="340" y="492" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="16">Outline priorities, dependencies, and milestones.</text>
-  <rect x="760" y="466" width="120" height="34" rx="17" fill="#E0F2FE"/>
-  <text x="780" y="488" fill="#0369A1" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">In Progress</text>
-  <text x="930" y="492" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="16">Apr 8, 2026</text>
-  <rect x="1090" y="462" width="64" height="36" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <rect x="1166" y="462" width="72" height="36" rx="12" fill="#DC2626"/>
-  <text x="1111" y="485" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Edit</text>
-  <text x="1187" y="485" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Delete</text>
-  <line x1="140" y1="528" x2="1260" y2="528" stroke="#E5E7EB"/>
-  <text x="140" y="570" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">Customer feedback triage</text>
-  <text x="340" y="570" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="16">Cluster support feedback into bugs, requests, and wins.</text>
-  <rect x="760" y="544" width="120" height="34" rx="17" fill="#FEF3C7"/>
-  <text x="796" y="566" fill="#B45309" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Todo</text>
-  <text x="930" y="570" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="16">Apr 6, 2026</text>
-  <line x1="140" y1="606" x2="1260" y2="606" stroke="#E5E7EB"/>
-  <text x="140" y="690" fill="#6B7280" font-family="Segoe UI, Arial, sans-serif" font-size="15">Page 1 of 2</text>
-  <rect x="1102" y="668" width="86" height="40" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <rect x="1200" y="668" width="60" height="40" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
-  <text x="1120" y="694" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Previous</text>
-  <text x="1218" y="694" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Next</text>
+  <rect width="1400" height="900" fill="#181F29"/>
+  <circle cx="160" cy="120" r="250" fill="#234A74" fill-opacity="0.18"/>
+  <circle cx="1220" cy="120" r="190" fill="#CE9652" fill-opacity="0.14"/>
+  <rect x="100" y="60" width="1200" height="120" rx="24" fill="#1C242F" stroke="rgba(159,180,205,0.14)"/>
+  <text x="150" y="118" fill="#EDF1F6" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700">Task Dashboard</text>
+  <text x="150" y="152" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="18">A clean place to manage work, track progress, and keep deadlines in view without the noise.</text>
+  <rect x="1048" y="94" width="54" height="42" rx="14" fill="#202935" stroke="rgba(159,180,205,0.14)"/>
+  <rect x="1116" y="94" width="96" height="42" rx="14" fill="#202935" stroke="rgba(159,180,205,0.14)"/>
+  <rect x="1226" y="94" width="84" height="42" rx="14" fill="#234A74" stroke="rgba(240,199,142,0.32)"/>
+  <text x="1141" y="121" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">Logout</text>
+  <text x="1248" y="121" fill="#FDFAF5" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">New Task</text>
+  <rect x="100" y="206" width="370" height="146" rx="22" fill="#1C242F" stroke="rgba(159,180,205,0.14)"/>
+  <rect x="515" y="206" width="370" height="146" rx="22" fill="#1C242F" stroke="rgba(159,180,205,0.14)"/>
+  <rect x="930" y="206" width="370" height="146" rx="22" fill="#1C242F" stroke="rgba(159,180,205,0.14)"/>
+  <text x="136" y="256" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="15" letter-spacing="2">TOTAL TASKS</text>
+  <text x="136" y="314" fill="#EDF1F6" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700">5</text>
+  <text x="136" y="338" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="16">Everything currently tracked</text>
+  <text x="551" y="256" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="15" letter-spacing="2">IN PROGRESS</text>
+  <text x="551" y="314" fill="#EDF1F6" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700">2</text>
+  <text x="551" y="338" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="16">Tasks actively moving</text>
+  <text x="966" y="256" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="15" letter-spacing="2">COMPLETED</text>
+  <text x="966" y="314" fill="#EDF1F6" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700">1</text>
+  <text x="966" y="338" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="16">Finished and checked off</text>
+  <rect x="100" y="386" width="1200" height="420" rx="24" fill="#1C242F" stroke="rgba(159,180,205,0.14)"/>
+  <text x="140" y="440" fill="#EDF1F6" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">Tasks</text>
+  <text x="140" y="474" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="16">Search, filter, sort, and manage your tasks.</text>
+  <rect x="140" y="506" width="400" height="48" rx="14" fill="#1A212C" stroke="rgba(159,180,205,0.16)"/>
+  <rect x="556" y="506" width="220" height="48" rx="14" fill="#1A212C" stroke="rgba(159,180,205,0.16)"/>
+  <rect x="792" y="506" width="250" height="48" rx="14" fill="#1A212C" stroke="rgba(159,180,205,0.16)"/>
+  <rect x="1060" y="507" width="170" height="46" rx="14" fill="#202935" stroke="rgba(159,180,205,0.14)"/>
+  <rect x="1234" y="507" width="52" height="46" rx="14" fill="#234A74"/>
+  <text x="162" y="537" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="16">Search by title</text>
+  <text x="579" y="537" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="16">All statuses</text>
+  <text x="815" y="537" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="16">Due date: soonest first</text>
+  <text x="1086" y="537" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">Table</text>
+  <text x="1248" y="537" fill="#FDFAF5" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Board</text>
+  <line x1="140" y1="586" x2="1260" y2="586" stroke="rgba(159,180,205,0.14)"/>
+  <text x="140" y="616" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">TITLE</text>
+  <text x="350" y="616" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">DESCRIPTION</text>
+  <text x="780" y="616" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">STATUS</text>
+  <text x="948" y="616" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">DUE DATE</text>
+  <text x="1105" y="616" fill="#9DA9B6" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2">ACTIONS</text>
+  <line x1="140" y1="636" x2="1260" y2="636" stroke="rgba(159,180,205,0.14)"/>
+  <text x="140" y="678" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">Prepare sprint roadmap</text>
+  <text x="350" y="678" fill="#D4DCE6" font-family="Segoe UI, Arial, sans-serif" font-size="16">Outline priorities, dependencies, and milestones.</text>
+  <rect x="780" y="652" width="130" height="36" rx="18" fill="#14344D"/>
+  <text x="803" y="675" fill="#76C7FF" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">In Progress</text>
+  <text x="948" y="678" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="16">Apr 8, 2026</text>
+  <rect x="1092" y="648" width="64" height="38" rx="12" fill="#202935" stroke="rgba(159,180,205,0.14)"/>
+  <rect x="1168" y="648" width="78" height="38" rx="12" fill="#B24D39"/>
+  <text x="1113" y="672" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Edit</text>
+  <text x="1188" y="672" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Delete</text>
+  <line x1="140" y1="714" x2="1260" y2="714" stroke="rgba(159,180,205,0.14)"/>
+  <text x="140" y="756" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">Design onboarding checklist</text>
+  <text x="350" y="756" fill="#D4DCE6" font-family="Segoe UI, Arial, sans-serif" font-size="16">Create a reusable checklist for new team members.</text>
+  <rect x="780" y="730" width="110" height="36" rx="18" fill="#3F3421"/>
+  <text x="818" y="753" fill="#F0C78E" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Todo</text>
+  <text x="948" y="756" fill="#EDF1F6" font-family="Segoe UI, Arial, sans-serif" font-size="16">Apr 12, 2026</text>
 </svg>
