@@ -1,0 +1,25 @@
+# dependencies
+/node_modules
+.npm-cache
+
+# next.js
+/.next
+/out
+
+# production
+/build
+*.tsbuildinfo
+
+# misc
+.DS_Store
+*.pem
+install.log
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# local env
+.env*.local
