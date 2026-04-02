@@ -32,11 +32,12 @@ A clean task management app built with Next.js App Router, TypeScript, Tailwind 
 
 ### Login
 
-![Login preview](./public/screenshots/login-preview.svg)
+![Login preview](./public/screenshots/login-preview.png)
 
 ### Dashboard
 
-![Dashboard preview](./public/screenshots/dashboard-preview.svg)
+![Dashboard preview](./public/screenshots/dashboard-preview.png)
+![Dashboard preview](./public/screenshots/dashboard-preview2.png)
 
 ## Setup
 

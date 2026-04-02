@@ -152,7 +152,7 @@ export function TaskFormDialog({
             </Button>
             <Button
               type="submit"
-              className="border border-[rgba(240,199,142,0.35)]"
+              className="border border-[rgba(240,199,142,0.35)] shadow-none"
             >
               {mode === "create" ? "Create task" : "Save changes"}
             </Button>
